@@ -243,6 +243,13 @@
     "BTC/USD_1day_2026-11-21": true,
     "BTC/USD_4h_2026-11-24 12:00:00": true,
     "AUD/USD_4h_2026-11-24 12:00:00": true,
-    "BTC/USD_1day_2026-11-23": true
+    "BTC/USD_1day_2026-11-23": true,
+    "BTC/USD_4h_2026-11-30 04:00:00": true,
+    "GBP/USD_4h_2026-11-30 04:00:00": true,
+    "USD/JPY_4h_2026-11-30 04:00:00": true,
+    "AUD/USD_4h_2026-11-30 04:00:00": true,
+    "USD/CAD_4h_2026-11-30 04:00:00": true,
+    "BTC/USD_1day_2026-11-29": true,
+    "GBP/USD_1day_2026-11-29": true
   }
 }
